@@ -1,0 +1,102 @@
+[
+    {
+        "nombre": "Agua embotellada 600ml",
+        "cantidad": 80,
+        "precio": 0.5
+    },
+    {
+        "nombre": "Gaseosa 2L",
+        "cantidad": 40,
+        "precio": 2.0
+    },
+    {
+        "nombre": "Leche 1L",
+        "cantidad": 35,
+        "precio": 1.1
+    },
+    {
+        "nombre": "Yogurt 1L",
+        "cantidad": 20,
+        "precio": 1.5
+    },
+    {
+        "nombre": "Jugo en caja 1L",
+        "cantidad": 25,
+        "precio": 1.2
+    },
+    {
+        "nombre": "Atún en lata",
+        "cantidad": 60,
+        "precio": 1.3
+    },
+    {
+        "nombre": "Sardinas en lata",
+        "cantidad": 50,
+        "precio": 1.0
+    },
+    {
+        "nombre": "Galletas paquete",
+        "cantidad": 70,
+        "precio": 0.8
+    },
+    {
+        "nombre": "Chocolate en barra",
+        "cantidad": 45,
+        "precio": 1.0
+    },
+    {
+        "nombre": "Pan (unidad)",
+        "cantidad": 100,
+        "precio": 0.15
+    },
+    {
+        "nombre": "Cerveza botella",
+        "cantidad": 50,
+        "precio": 1.5
+    },
+    {
+        "nombre": "Energizante lata",
+        "cantidad": 30,
+        "precio": 1.2
+    },
+    {
+        "nombre": "Detergente líquido 1L",
+        "cantidad": 20,
+        "precio": 2.8
+    },
+    {
+        "nombre": "Cloro 1L",
+        "cantidad": 25,
+        "precio": 1.0
+    },
+    {
+        "nombre": "Jabón de baño (unidad)",
+        "cantidad": 40,
+        "precio": 0.9
+    },
+    {
+        "nombre": "Shampoo 400ml",
+        "cantidad": 18,
+        "precio": 3.5
+    },
+    {
+        "nombre": "Pasta dental",
+        "cantidad": 30,
+        "precio": 1.8
+    },
+    {
+        "nombre": "Papel higiénico (4 rollos)",
+        "cantidad": 35,
+        "precio": 2.2
+    },
+    {
+        "nombre": "Servilletas paquete",
+        "cantidad": 25,
+        "precio": 1.0
+    },
+    {
+        "nombre": "Atun",
+        "cantidad": 10,
+        "precio": 1.5
+    }
+]
